@@ -84,7 +84,7 @@ Machine learning and deep learning on real datasets, from preparation to evaluat
 </div>
 
 <details>
-<summary><b>▸ Machine learning, deep learning & project tools (click to expand)</b></summary>
+<summary><b>Machine learning, deep learning & project tools (click to expand)</b></summary>
 <br>
 
 <div align="center">
