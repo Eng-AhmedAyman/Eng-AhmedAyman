@@ -10,7 +10,7 @@
 <br><br>
 
 <a href="https://www.linkedin.com/in/ahmed-ayman-data/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:ahmedayman162210@gmail.com"><img src="https://img.shields.io/badge/Email-Say_Hello-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=ahmedayman162210@gmail.com"><img src="https://img.shields.io/badge/Email-Say_Hello-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <img src="https://komarev.com/ghpvc/?username=Eng-AhmedAyman&label=Profile+views&color=00C896&style=for-the-badge" alt="Profile views" />
 
 </div>
@@ -121,6 +121,9 @@ My role: data collection and model development.
 
 ═══════════════════════════════════════════════════════════════════════════════ -->
 
+<!-- ═══════════════ GITHUB STATS (hidden: the public stats service is down) ═══════════════
+     To show it again later: delete the opening and closing comment markers around this block.
+
 ## 📈 GitHub Stats
 
 <div align="center">
@@ -138,6 +141,8 @@ My role: data collection and model development.
 
 <br>
 
+═══════════════════════════════════════════════════════════════════════════════ -->
+
 ## 🐍 Contribution Snake
 
 <div align="center">
@@ -154,7 +159,7 @@ My role: data collection and model development.
 ## 🤝 Let's Connect
 
 I'm always happy to talk data, dashboards and analytics, or to collaborate on projects.
-**[Message me on LinkedIn](https://www.linkedin.com/in/ahmed-ayman-data/)** or **[send an email](mailto:ahmedayman162210@gmail.com)**.
+**[Message me on LinkedIn](https://www.linkedin.com/in/ahmed-ayman-data/)** or **[send an email](https://mail.google.com/mail/?view=cm&fs=1&to=ahmedayman162210@gmail.com)**.
 
 <div align="center">
 
